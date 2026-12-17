@@ -21,7 +21,7 @@ bulles d'aide, plaques des lieux, étapes du tutoriel, écrans de duel.
 
 ## 1.1 Ce qu'il vous faut
 
-Le patch : `patch/CardFighters2Expand_FR_v1.0.ips`.
+Le patch : `patch/CardFighters2Expand_FR_v1.0.1.ips`.
 
 **Votre propre** copie de la cartouche **japonaise**, non modifiée et sans en-tête. Aucune ROM n'est
 fournie ici. Vérifiez-la :
@@ -60,7 +60,7 @@ Fabriquez une fois pour toutes une ROM patchée :
 - ou avec l'outil fourni (Python 3) :
 
   ```
-  python tools/ips.py apply "SNK vs. Capcom - Card Fighters 2 - Expand Edition (Japan).ngc" patch/CardFighters2Expand_FR_v1.0.ips CardFighters2Expand_FR.ngc
+  python tools/ips.py apply "SNK vs. Capcom - Card Fighters 2 - Expand Edition (Japan).ngc" patch/CardFighters2Expand_FR_v1.0.1.ips CardFighters2Expand_FR.ngc
   ```
 
 Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel que soit l'outil :
@@ -78,7 +78,9 @@ enregistrée avec la version japonaise peut être reprise, à condition que votr
 cartouche la retrouve (même nom de fichier de sauvegarde, par exemple). Cela a été vérifié avec une
 sauvegarde reprise d'une autre version du jeu.
 
-## 1.5 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0)
+## 1.5 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0.1)
+
+**Nouveau en v1.0.1** : correction du fichier de patch seulement, la traduction ne change pas. La v1.0 laissait à l'outil de patch le soin de remplir une partie de la zone ajoutée (2 Mio → 4 Mio) avec des zéros ; certains outils la remplissent avec des FF, ce qui abîmait le jeu (lettres ou textes manquants). Le patch écrit maintenant tout lui-même. La ROM française obtenue est identique à celle de la v1.0 (mêmes empreintes).
 
 Vérifié à l'émulateur : écran titre et logo, début de l'histoire (prologue, saisie du nom, club de cartes,
 école, bureau de la directrice), menu principal, atelier du deck (liste et fiches des cartes), lexique,
